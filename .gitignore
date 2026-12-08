@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Environment & secrets
+.env
+.env.local
+.env.*
+!.env.example
+!frontend/.env.example
+
+# Local vector/database persistence
+chroma_data/
+postgres_data/
+
+# Frontend & Vercel
+frontend/node_modules/
+frontend/dist/
+frontend/.vercel/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
